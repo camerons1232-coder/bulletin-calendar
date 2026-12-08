@@ -1,0 +1,336 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Francis of Assisi (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:C-1-lit3-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Mary
+DTSTART;TZID=America/New_York:20261208T071500
+DTEND;TZID=America/New_York:20261208T081500
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 6\, 2026
+ \, page 6. https://files.ecatholic.com/22688/bulletins/20261206.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit4-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Visitation
+DTSTART;TZID=America/New_York:20261208T120000
+DTEND;TZID=America/New_York:20261208T130000
+LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
+DESCRIPTION:Church closed for renovation\; Masses held in the hall behind
+  it.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Franci
+ s of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.ecath
+ olic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit5-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Mary
+DTSTART;TZID=America/New_York:20261208T171500
+DTEND;TZID=America/New_York:20261208T181500
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Francis of Assisi family bulletin\, Dec 6\, 2026
+ \, page 6. https://files.ecatholic.com/22688/bulletins/20261206.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit6-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Visitation
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T200000
+LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
+DESCRIPTION:Church closed for renovation\; Masses held in the hall behind
+  it.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Franci
+ s of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.ecath
+ olic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit7-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Mary\, 7721 N Main St\, Camden\, OH 45311
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.
+ ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit8-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.
+ ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit9-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.
+ ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit10-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
+DESCRIPTION:Children's Choir.\nEnd time not printed\, so it is set to 1 h
+ our.\nSource: St. Francis of Assisi family bulletin\, Dec 6\, 2026\, pag
+ e 6. https://files.ecatholic.com/22688/bulletins/20261206.pdf\nUnofficia
+ l. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit11-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Midnight Mass at Visitation
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
+DESCRIPTION:Church closed for renovation\; Masses held in the hall behind
+  it.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Franci
+ s of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.ecath
+ olic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit12-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Visitation
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
+DESCRIPTION:Church closed for renovation\; Masses held in the hall behind
+  it.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Franci
+ s of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.ecath
+ olic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit13-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. Mary\, 7721 N Main St\, Camden\, OH 45311
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.
+ ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit14-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T170000
+LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.
+ ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit15-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Mary
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T200000
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.
+ ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit16-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Mass at Visitation
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
+DESCRIPTION:Church closed for renovation\; Masses held in the hall behind
+  it.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Franci
+ s of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.ecath
+ olic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit17-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Mass at St. Mary
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 6\, 2026\, page 6. https://files.
+ ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-fel26-20261216@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Community Dinner at St. Mary
+DTSTART;TZID=America/New_York:20261216T173000
+DTEND;TZID=America/New_York:20261216T183000
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:All are welcome\; volunteers and donations needed.\nSource: S
+ t. Francis of Assisi family bulletin\, Dec 6\, 2026\, page 4. https://fi
+ les.ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-fel27-20261229@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Free Community Dinner at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T173000
+LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
+DESCRIPTION:All are welcome\; volunteers and donations needed.\nSource: S
+ t. Francis of Assisi family bulletin\, Dec 6\, 2026\, page 4. https://fi
+ les.ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-con18-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261212T143000
+DTEND;TZID=America/New_York:20261212T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:Also 45 minutes before daily Masses.\nSource: St. Francis of 
+ Assisi family bulletin\, Dec 6\, 2026\, page 2. https://files.ecatholic.
+ com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-con19-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Visitation
+DTSTART;TZID=America/New_York:20261212T160000
+DTEND;TZID=America/New_York:20261212T170000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
+DESCRIPTION:Also 45 minutes before daily Masses.\nSource: St. Francis of 
+ Assisi family bulletin\, Dec 6\, 2026\, page 2. https://files.ecatholic.
+ com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-ado20-20270107@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at Visitation
+DTSTART;TZID=America/New_York:20270107T090000
+DTEND;TZID=America/New_York:20270107T200000
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20270203T045959Z
+LOCATION:Visitation\, 407 E Main St\, Eaton\, OH 45320
+DESCRIPTION:Confession 7 to 8 p.m. during adoration.\nSource: St. Francis
+  of Assisi family bulletin\, Dec 6\, 2026\, page 4. https://files.ecatho
+ lic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin bef
+ ore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-ado21-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T200000
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270203T045959Z
+LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
+DESCRIPTION:Confession available during adoration.\nSource: St. Francis o
+ f Assisi family bulletin\, Dec 6\, 2026\, page 4. https://files.ecatholi
+ c.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bulletin befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-ado22-20261214@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Rosary and Holy Hour at St. Mary
+DTSTART;TZID=America/New_York:20261214T140000
+DTEND;TZID=America/New_York:20261214T150000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270203T045959Z
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:Source: St. Francis of Assisi family bulletin\, Dec 6\, 2026\
+ , page 4. https://files.ecatholic.com/22688/bulletins/20261206.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-ado23-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Mary
+DTSTART;TZID=America/New_York:20261208T080000
+DTEND;TZID=America/New_York:20261208T170000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20270203T045959Z
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:Source: St. Francis of Assisi family bulletin\, Dec 6\, 2026\
+ , page 4. https://files.ecatholic.com/22688/bulletins/20261206.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-ado24-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Mary
+DTSTART;TZID=America/New_York:20261209T080000
+DTEND;TZID=America/New_York:20261209T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:St. Mary\, 111 E High St\, Oxford\, OH 45056
+DESCRIPTION:Source: St. Francis of Assisi family bulletin\, Dec 6\, 2026\
+ , page 4. https://files.ecatholic.com/22688/bulletins/20261206.pdf\nUnof
+ ficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-1-lit25-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Patriotic Rosary at St. John the Evangelist
+DTSTART;TZID=America/New_York:20261209T100000
+DTEND;TZID=America/New_York:20261209T110000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:St. John the Evangelist\, 400 N Spring St\, New Paris\, OH 45347
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. F
+ rancis of Assisi family bulletin\, Dec 6\, 2026\, page 3. https://files.
+ ecatholic.com/22688/bulletins/20261206.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Bernard\, Taylor Creek (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SW-5-lit3-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Bernard
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 6\, 202
+ 6\, page 8. https://files.ecatholic.com/34184/bulletins/20261206.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-eve14-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent and Christmas Concert at St. Bernard
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T193000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of Heaven family bulletin\, Dec 6\, 2026\, page 9. https://files
+ .ecatholic.com/34184/bulletins/20261206.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-dea18-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Gift Return Deadline at St. Bernard
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Church Entrances\, St. Bernard\, 7130 Harrison Ave\, Cincinnati\
+ , OH 45247
+DESCRIPTION:Attach request card\; for the Dec 17 distribution.\nNo time p
+ rinted.\nSource: Mary\, Queen of Heaven family bulletin\, Dec 6\, 2026\,
+  page 6. https://files.ecatholic.com/34184/bulletins/20261206.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-fel20-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Second Sunday Social (Donut Sunday) at St. Bernard
+DTSTART;TZID=America/New_York:20261213T093000
+DTEND;TZID=America/New_York:20261213T103000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of Heaven family bulletin\, Dec 6\, 2026\, page 9. https://files
+ .ecatholic.com/34184/bulletins/20261206.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-fel21-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Second Sunday Social (Donut Sunday) at St. Bernard
+DTSTART;TZID=America/New_York:20261213T113000
+DTEND;TZID=America/New_York:20261213T123000
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mary\
+ , Queen of Heaven family bulletin\, Dec 6\, 2026\, page 9. https://files
+ .ecatholic.com/34184/bulletins/20261206.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-5-con10-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Bernard
+DTSTART;TZID=America/New_York:20261212T150000
+DTEND;TZID=America/New_York:20261212T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. Bernard\, 7130 Harrison Ave\, Cincinnati\, OH 45247
+DESCRIPTION:Source: Mary\, Queen of Heaven family bulletin\, Dec 6\, 2026
+ \, page 3. https://files.ecatholic.com/34184/bulletins/20261206.pdf\nUno
+ fficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

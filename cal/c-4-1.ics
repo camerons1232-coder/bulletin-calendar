@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sacred Heart\, Fairfield (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:C-4-lit4-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261208T081500
+DTEND;TZID=America/New_York:20261208T091500
+LOCATION:Sacred Heart\, 400 Nilles Rd\, Fairfield\, OH 45014
+DESCRIPTION:With the school children.\nEnd time not printed\, so it is se
+ t to 1 hour.\nSource: Immaculate Heart of Mary Advent and Christmas Sche
+ dule. https://irp.cdn-website.com/b906314d/files/uploaded/advent-christm
+ as-schedule-handout+%281%29.pdf\nUnofficial. Check the bulletin before y
+ ou go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-4-con6-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Communal Penance Service at Sacred Heart
+DTSTART;TZID=America/New_York:20261209T190000
+DTEND;TZID=America/New_York:20261209T193000
+LOCATION:Sacred Heart\, 400 Nilles Rd\, Fairfield\, OH 45014
+DESCRIPTION:Both parishes together.\nEnd time not printed\, so it is set 
+ to 30 minutes.\nSource: Immaculate Heart of Mary Advent and Christmas Sc
+ hedule. https://irp.cdn-website.com/b906314d/files/uploaded/advent-chris
+ tmas-schedule-handout+%281%29.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-4-lit7-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Rorate Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261212T070000
+DTEND;TZID=America/New_York:20261212T080000
+LOCATION:Sacred Heart\, 400 Nilles Rd\, Fairfield\, OH 45014
+DESCRIPTION:Candlelight Mass before sunrise.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Immaculate Heart of Mary Advent and Christm
+ as Schedule. https://irp.cdn-website.com/b906314d/files/uploaded/advent-
+ christmas-schedule-handout+%281%29.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-4-eve9-20261220@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:A Very Mary Advent Talk at Sacred Heart
+DTSTART;TZID=America/New_York:20261220T120000
+DTEND;TZID=America/New_York:20261220T130000
+LOCATION:Fellowship Hall\, Sacred Heart\, 400 Nilles Rd\, Fairfield\, OH 
+ 45014
+DESCRIPTION:She pondered these things in her heart.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Immaculate Heart of Mary Advent and 
+ Christmas Schedule. https://irp.cdn-website.com/b906314d/files/uploaded/
+ advent-christmas-schedule-handout+%281%29.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-4-lit10-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Sacred Heart\, 400 Nilles Rd\, Fairfield\, OH 45014
+DESCRIPTION:Christmas music starts at 2 p.m.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Immaculate Heart of Mary Advent and Christm
+ as Schedule. https://irp.cdn-website.com/b906314d/files/uploaded/advent-
+ christmas-schedule-handout+%281%29.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-4-lit14-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:Sacred Heart\, 400 Nilles Rd\, Fairfield\, OH 45014
+DESCRIPTION:Christmas music starts at 10:30 a.m.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Immaculate Heart of Mary Advent and Chr
+ istmas Schedule. https://irp.cdn-website.com/b906314d/files/uploaded/adv
+ ent-christmas-schedule-handout+%281%29.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:C-4-lit15-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Sacred Heart
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Sacred Heart\, 400 Nilles Rd\, Fairfield\, OH 45014
+DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Immaculate Heart of Mary Advent and Christmas Schedule. http
+ s://irp.cdn-website.com/b906314d/files/uploaded/advent-christmas-schedul
+ e-handout+%281%29.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

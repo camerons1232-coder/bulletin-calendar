@@ -1,0 +1,461 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blessed Trinity (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SW-6-lit5-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:All-school Mass.\nEnd time not printed\, so it is set to 1 ho
+ ur.\nSource: Blessed Trinity family bulletin\, Dec 6\, 2026. https://fil
+ es.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20Cincinnati%
+ 2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit6-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit7-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. John Neumann
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 45240
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit8-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261208T183000
+DTEND;TZID=America/New_York:20261208T193000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-eve9-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Women's Bible Study at St. John the Baptist
+DTSTART;TZID=America/New_York:20261209T091500
+DTEND;TZID=America/New_York:20261209T101500
+LOCATION:Parish Office\, St. John the Baptist\, 5361 Dry Ridge Rd\, Cinci
+ nnati\, OH 45252
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-fel10-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Seniors Luncheon at St. John the Baptist
+DTSTART;TZID=America/New_York:20261209T130000
+DTEND;TZID=America/New_York:20261209T140000
+LOCATION:Gathering Space\, St. John the Baptist\, 5361 Dry Ridge Rd\, Cin
+ cinnati\, OH 45252
+DESCRIPTION:Chicken and rolls provided\; bring a side or dessert.\nEnd ti
+ me not printed\, so it is set to 1 hour.\nSource: Blessed Trinity family
+  bulletin\, Dec 6\, 2026. https://files.ecatholic.com/34556/documents/20
+ 26/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial. Ch
+ eck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-fel11-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Forever Young Seniors Christmas Party at Corpus Christi
+DTSTART;TZID=America/New_York:20261210T113000
+DTEND;TZID=America/New_York:20261210T123000
+LOCATION:Francis Hall\, Corpus Christi\, 2014 Springdale Rd\, Cincinnati\
+ , OH 45231
+DESCRIPTION:Hot lunch\; RSVP required.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 6\, 2026. h
+ ttps://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20C
+ incinnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-eve12-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Fr. Don's Lectionary Reflections at St. John Neumann
+DTSTART;TZID=America/New_York:20261210T133000
+DTEND;TZID=America/New_York:20261210T143000
+LOCATION:Youth Room\, St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 
+ 45240
+DESCRIPTION:Also 6:30 p.m.\; no reservation needed.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: Blessed Trinity family bulletin\, De
+ c 6\, 2026. https://files.ecatholic.com/34556/documents/2026/12/Blessed%
+ 20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bullet
+ in before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-fel13-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Men's Organization Communion Service at St. John Neumann
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T193000
+LOCATION:Daniel Hall\, St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH
+  45240
+DESCRIPTION:Men 18 and up\; light meal.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 6\, 2026. 
+ https://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20
+ Cincinnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-fel14-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Breakfast with Santa at St. John Neumann
+DTSTART;TZID=America/New_York:20261213T094500
+DTEND;TZID=America/New_York:20261213T104500
+LOCATION:Daniel Hall\, St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH
+  45240
+DESCRIPTION:Free\, after the 8:45 a.m. Mass.\nEnd time not printed\, so i
+ t is set to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 6\, 2
+ 026. https://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trini
+ ty%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin befo
+ re you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit15-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Taizé Evening Prayer at St. John the Baptist
+DTSTART;TZID=America/New_York:20261213T183000
+DTEND;TZID=America/New_York:20261213T193000
+LOCATION:Church\, St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\,
+  OH 45252
+DESCRIPTION:Candlelit prayer and music.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 6\, 2026. 
+ https://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20
+ Cincinnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con16-20261216@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Reconciliation Service at Corpus Christi
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T193000
+LOCATION:Church\, Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 4
+ 5231
+DESCRIPTION:Several priests for individual confessions.\nEnd time not pri
+ nted\, so it is set to 30 minutes.\nSource: Blessed Trinity family bulle
+ tin\, Dec 6\, 2026. https://files.ecatholic.com/34556/documents/2026/12/
+ Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-eve17-20261217@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Fr. Don's Lectionary Reflections at St. John Neumann
+DTSTART;TZID=America/New_York:20261217T133000
+DTEND;TZID=America/New_York:20261217T143000
+LOCATION:Youth Room\, St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 
+ 45240
+DESCRIPTION:Also 6:30 p.m.\nEnd time not printed\, so it is set to 1 hour
+ .\nSource: Blessed Trinity family bulletin\, Dec 6\, 2026. https://files
+ .ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20Cincinnati%20
+ 12-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit18-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit19-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. John Neumann
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 45240
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit20-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. John Neumann
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 45240
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit21-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit22-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit23-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261225T083000
+DTEND;TZID=America/New_York:20261225T093000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit24-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. John Neumann
+DTSTART;TZID=America/New_York:20261225T084500
+DTEND;TZID=America/New_York:20261225T094500
+LOCATION:St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 45240
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit25-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261225T104500
+DTEND;TZID=America/New_York:20261225T114500
+LOCATION:Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit26-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit27-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit28-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit29-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Mass at St. John the Baptist
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit30-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Mass at St. John Neumann
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 45240
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-ado31-20261214@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Adoration Begins at St. John the Baptist
+DTSTART;TZID=America/New_York:20261214T090000
+DTEND;TZID=America/New_York:20261214T100000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270203T045959Z
+LOCATION:Chapel\, St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\,
+  OH 45252
+DESCRIPTION:Runs Monday 9 a.m. to Wednesday 8:30 a.m.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Blessed Trinity family bulletin\, 
+ Dec 6\, 2026. https://files.ecatholic.com/34556/documents/2026/12/Blesse
+ d%20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bull
+ etin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-ado32-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Adoration at Corpus Christi
+DTSTART;TZID=America/New_York:20261208T170000
+DTEND;TZID=America/New_York:20261208T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Church\, Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 4
+ 5231
+DESCRIPTION:Source: Blessed Trinity family bulletin\, Dec 6\, 2026. https
+ ://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20Cinci
+ nnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-ado33-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Adoration at St. John Neumann
+DTSTART;TZID=America/New_York:20261210T180000
+DTEND;TZID=America/New_York:20261210T210000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:Chapel\, St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 4524
+ 0
+DESCRIPTION:Source: Blessed Trinity family bulletin\, Dec 6\, 2026. https
+ ://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20Cinci
+ nnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con34-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Corpus Christi
+DTSTART;TZID=America/New_York:20261208T170000
+DTEND;TZID=America/New_York:20261208T174500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Church\, Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 4
+ 5231
+DESCRIPTION:None Dec 15-17\, 24\, 26\, 29-31.\nSource: Blessed Trinity fa
+ mily bulletin\, Dec 6\, 2026. https://files.ecatholic.com/34556/document
+ s/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con35-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. John the Baptist
+DTSTART;TZID=America/New_York:20261209T170000
+DTEND;TZID=America/New_York:20261209T173000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:Chapel\, St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\,
+  OH 45252
+DESCRIPTION:None Dec 15-17\, 24\, 26\, 29-31.\nSource: Blessed Trinity fa
+ mily bulletin\, Dec 6\, 2026. https://files.ecatholic.com/34556/document
+ s/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con36-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. John Neumann
+DTSTART;TZID=America/New_York:20261210T170000
+DTEND;TZID=America/New_York:20261210T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:Church\, St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 4524
+ 0
+DESCRIPTION:None Dec 15-17\, 24\, 26\, 29-31.\nSource: Blessed Trinity fa
+ mily bulletin\, Dec 6\, 2026. https://files.ecatholic.com/34556/document
+ s/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con37-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. John Neumann
+DTSTART;TZID=America/New_York:20261212T133000
+DTEND;TZID=America/New_York:20261212T143000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. John Neumann\, 12191 Mill Rd\, Cincinnati\, OH 45240
+DESCRIPTION:Source: Blessed Trinity family bulletin\, Dec 6\, 2026. https
+ ://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20Cinci
+ nnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con38-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. John the Baptist
+DTSTART;TZID=America/New_York:20261212T150000
+DTEND;TZID=America/New_York:20261212T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. John the Baptist\, 5361 Dry Ridge Rd\, Cincinnati\, OH 45252
+DESCRIPTION:Source: Blessed Trinity family bulletin\, Dec 6\, 2026. https
+ ://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20Cinci
+ nnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

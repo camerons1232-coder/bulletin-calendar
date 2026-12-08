@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Mary\, Bethel (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SE-6-lit5-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Mary
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T200000
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:Holy day of obligation\; no 8:30 a.m. Mass at St. Mary that d
+ ay.\nEnd time not printed\, so it is set to 1 hour.\nSource: Stella Mari
+ s family bulletin\, Dec 6\, 2026\, page 3. https://files.ecatholic.com/3
+ 0362/bulletins/20261206.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-lit9-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T160000
+DTEND;TZID=America/New_York:20261224T170000
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
+ a Maris family bulletin\, Dec 6\, 2026\, page 7. https://files.ecatholic
+ .com/30362/bulletins/20261206.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-lit15-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Mary
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Stell
+ a Maris family bulletin\, Dec 6\, 2026\, page 7. https://files.ecatholic
+ .com/30362/bulletins/20261206.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-ado31-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Brief Adoration at the End of Mass at St. Mary
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:Near the end of the weekend Mass.\nNo time printed.\nSource: 
+ Stella Maris family bulletin\, Dec 6\, 2026\, page 7. https://files.ecat
+ holic.com/30362/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-con20-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Mary
+DTSTART;TZID=America/New_York:20261210T180000
+DTEND;TZID=America/New_York:20261210T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:Also by appointment.\nSource: Stella Maris family bulletin\, 
+ Dec 6\, 2026\, page 2. https://files.ecatholic.com/30362/bulletins/20261
+ 206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-6-ado25-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Exposition at St. Mary
+DTSTART;TZID=America/New_York:20261210T170000
+DTEND;TZID=America/New_York:20261210T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:St. Mary\, 3398 SR 125\, Bethel\, OH 45106
+DESCRIPTION:No adoration Dec 21 to Jan 4.\nSource: Stella Maris family bu
+ lletin\, Dec 6\, 2026\, page 2. https://files.ecatholic.com/30362/bullet
+ ins/20261206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

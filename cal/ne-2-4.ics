@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Charles Borromeo\, South Charleston (Bulletin to Calenda
+ r)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-2-dea18-20261220@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:SVdP Giving Tree Donation Deadline
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:St. Rose Family of Parishes
+DESCRIPTION:Diapers\, wipes and sanitary products\; return items under th
+ e tree.\nNo time printed.\nSource: St. Rose family bulletin\, Dec 6\, 20
+ 26\, page 5. https://files.ecatholic.com/37798/bulletins/20261206.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-2-con19-20270109@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Second Saturday Confessions at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270109T160000
+DTEND;TZID=America/New_York:20270109T163000
+LOCATION:St. Charles Borromeo\, 31 N Chillicothe St\, South Charleston\, 
+ OH 45368
+DESCRIPTION:New monthly time starting in January.\nEnd time not printed\,
+  so it is set to 30 minutes.\nSource: St. Rose family bulletin\, Dec 6\,
+  2026\, page 4. https://files.ecatholic.com/37798/bulletins/20261206.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

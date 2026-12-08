@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Andrew\, Milford (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SE-7-lit4-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Andrew
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary Magdalene family bulletin\, Dec 6\, 2026\, page 5. https://files.eca
+ tholic.com/22409/bulletins/20261206.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit5-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Andrew
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T200000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary Magdalene family bulletin\, Dec 6\, 2026\, page 5. https://files.eca
+ tholic.com/22409/bulletins/20261206.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-dea12-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:St. Vincent de Paul Food Drive: Peanut Butter and Jelly at St. An
+ drew
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+LOCATION:Narthex\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Bins out the weekend of Dec 12-13.\nNo time printed.\nSource:
+  St. Mary Magdalene family bulletin\, Dec 6\, 2026\, page 6. https://fil
+ es.ecatholic.com/22409/bulletins/20261206.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-fel16-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Caroling at Eastgate Springs
+DTSTART;TZID=America/New_York:20261213T130000
+DTEND;TZID=America/New_York:20261213T140000
+LOCATION:4400 Glen Este-Withamsville Rd.\, Cincinnati
+DESCRIPTION:Bring a dozen cookies\; songbooks provided.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Mary Magdalene family bullet
+ in\, Dec 6\, 2026\, page 4. https://files.ecatholic.com/22409/bulletins/
+ 20261206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-fel17-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Caroling at Sem Haven
+DTSTART;TZID=America/New_York:20261213T150000
+DTEND;TZID=America/New_York:20261213T160000
+LOCATION:225 Cleveland Ave.\, Milford
+DESCRIPTION:Bring a dozen cookies\; songbooks provided.\nEnd time not pri
+ nted\, so it is set to 1 hour.\nSource: St. Mary Magdalene family bullet
+ in\, Dec 6\, 2026\, page 4. https://files.ecatholic.com/22409/bulletins/
+ 20261206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-you18-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Young Adult and Family Ministry at St. Andrew
+DTSTART;TZID=America/New_York:20261213T160000
+DTEND;TZID=America/New_York:20261213T173000
+LOCATION:Church Basement\, St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Childcare provided\; all welcome.\nSource: St. Mary Magdalene
+  family bulletin\, Dec 6\, 2026\, page 6. https://files.ecatholic.com/22
+ 409/bulletins/20261206.pdf\nUnofficial. Check the bulletin before you go
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit21-20261221@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Longest Night: A Service of Hope and Healing at St. Andrew
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T200000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Light refreshments after\; all welcome.\nEnd time not printed
+ \, so it is set to 1 hour.\nSource: St. Mary Magdalene family bulletin\,
+  Dec 6\, 2026\, page 5. https://files.ecatholic.com/22409/bulletins/2026
+ 1206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit22-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Andrew
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary Magdalene family bulletin\, Dec 6\, 2026\, page 4. https://files.eca
+ tholic.com/22409/bulletins/20261206.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit23-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Andrew
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T183000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary Magdalene family bulletin\, Dec 6\, 2026\, page 4. https://files.eca
+ tholic.com/22409/bulletins/20261206.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit24-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Midnight Mass at St. Andrew
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: St. Mary Magdalene family bulletin\, Dec 6\, 2026\, page 4. ht
+ tps://files.ecatholic.com/22409/bulletins/20261206.pdf\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-lit31-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Andrew
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: St. M
+ ary Magdalene family bulletin\, Dec 6\, 2026\, page 4. https://files.eca
+ tholic.com/22409/bulletins/20261206.pdf\nUnofficial. Check the bulletin 
+ before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-con34-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Andrew
+DTSTART;TZID=America/New_York:20261209T173000
+DTEND;TZID=America/New_York:20261209T180000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:Also by appointment.\nEnd time not printed\, so it is set to 
+ 30 minutes.\nSource: St. Mary Magdalene family bulletin\, Dec 6\, 2026\,
+  page 3. https://files.ecatholic.com/22409/bulletins/20261206.pdf\nUnoff
+ icial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SE-7-ado37-20270105@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Exposition at St. Andrew
+DTSTART;TZID=America/New_York:20270105T080000
+DTEND;TZID=America/New_York:20270105T120000
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20270203T045959Z
+LOCATION:St. Andrew\, 551 Main St\, Milford\, OH 45150
+DESCRIPTION:After the 7:30 a.m. Mass until noon.\nStart time worked out f
+ rom the Mass time printed.\nSource: St. Mary Magdalene family bulletin\,
+  Dec 6\, 2026\, page 3. https://files.ecatholic.com/22409/bulletins/2026
+ 1206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

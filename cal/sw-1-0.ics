@@ -1,0 +1,234 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Our Lady of Visitation\, Cincinnati (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SW-1-lit4-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 6\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGyX
+ liG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882d
+ a5xzc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-lit5-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261208T120000
+DTEND;TZID=America/New_York:20261208T130000
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 6\, 2026\, page 3. https://bulletins.disco
+ vermass.com/download.php?bulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGyX
+ liG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882d
+ a5xzc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-con6-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Confessions at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261210T170000
+DTEND;TZID=America/New_York:20261210T180000
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 6\, 2026\, page 3.
+  https://bulletins.discovermass.com/download.php?bulletin=LoQDBsGEQvZqAm
+ %2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXc
+ JMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-con7-20261217@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Confessions at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261217T170000
+DTEND;TZID=America/New_York:20261217T180000
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 6\, 2026\, page 3.
+  https://bulletins.discovermass.com/download.php?bulletin=LoQDBsGEQvZqAm
+ %2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXc
+ JMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-you22-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Youth Ministry Christmas Party at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261213T170000
+DTEND;TZID=America/New_York:20261213T180000
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:High school youth ministry.\nEnd time not printed\, so it is 
+ set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 6\, 2026\, pa
+ ge 3. https://bulletins.discovermass.com/download.php?bulletin=LoQDBsGEQ
+ vZqAm%2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXup
+ SdxXcJMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-you23-20270124@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:High School Youth Ministry at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20270124T170000
+DTEND;TZID=America/New_York:20270124T190000
+LOCATION:Pavilion\, Our Lady of Visitation\, 3172 South Rd\, Cincinnati\,
+  OH 45248
+DESCRIPTION:Regular meeting\; no meetings Dec 27 or Jan 10.\nSource: Divi
+ ne Mercy family bulletin\, Dec 6\, 2026\, page 3. https://bulletins.disc
+ overmass.com/download.php?bulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGy
+ XliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882
+ da5xzc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-lit26-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Lessons and Carols at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261213T190000
+DTEND;TZID=America/New_York:20261213T200000
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Divin
+ e Mercy family bulletin\, Dec 6\, 2026\, page 4. https://bulletins.disco
+ vermass.com/download.php?bulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGyX
+ liG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882d
+ a5xzc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve32-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Cookie Collection at Our Lady of Visitation
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+LOCATION:Welcome Center\, Our Lady of Visitation\, 3172 South Rd\, Cincin
+ nati\, OH 45248
+DESCRIPTION:Also Dec 13\; cookies for the jail ministry.\nNo time printed
+ .\nSource: Divine Mercy family bulletin\, Dec 6\, 2026\, page 5. https:/
+ /bulletins.discovermass.com/download.php?bulletin=LoQDBsGEQvZqAm%2B8LpRA
+ d8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z
+ 7o466u832aOx882da5xzc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve33-20261214@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Guadalupe Play at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T200000
+LOCATION:School Auditorium\, Our Lady of Visitation\, 3172 South Rd\, Cin
+ cinnati\, OH 45248
+DESCRIPTION:Students tell the story of Our Lady of Guadalupe.\nEnd time n
+ ot printed\, so it is set to 1 hour.\nSource: Divine Mercy family bullet
+ in\, Dec 6\, 2026\, page 7. https://bulletins.discovermass.com/download.
+ php?bulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2
+ Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial.
+  Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve35-20270114@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Baptism Class at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T200000
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:For parents\; call 513-922-2056 to register.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, 
+ Dec 6\, 2026\, page 6. https://bulletins.discovermass.com/download.php?b
+ ulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%
+ 2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Chec
+ k the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-con11-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261212T143000
+DTEND;TZID=America/New_York:20261212T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 6\, 2026\, page 2.
+  https://bulletins.discovermass.com/download.php?bulletin=LoQDBsGEQvZqAm
+ %2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXc
+ JMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-ado14-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261210T124500
+DTEND;TZID=America/New_York:20261210T180000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:Source: Divine Mercy family bulletin\, Dec 6\, 2026\, page 2.
+  https://bulletins.discovermass.com/download.php?bulletin=LoQDBsGEQvZqAm
+ %2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXc
+ JMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve16-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Study at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261208T183000
+DTEND;TZID=America/New_York:20261208T193000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Welcome Center\, Our Lady of Visitation\, 3172 South Rd\, Cincin
+ nati\, OH 45248
+DESCRIPTION:Advent study\; sessions began Dec 1.\nEnd time not printed\, 
+ so it is set to 1 hour.\nSource: Divine Mercy family bulletin\, Dec 6\, 
+ 2026\, page 3. https://bulletins.discovermass.com/download.php?bulletin=
+ LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67
+ tMQbiSXupSdxXcJMPPrp5z7o466u832aOx882da5xzc%3D\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-you18-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Junior Choir Practice at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261208T150000
+DTEND;TZID=America/New_York:20261208T161500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:Grades 3 to 8\; Advent and Christmas season only.\nSource: Di
+ vine Mercy family bulletin\, Dec 6\, 2026\, page 3. https://bulletins.di
+ scovermass.com/download.php?bulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8kYkaunG
+ GyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u832aOx8
+ 82da5xzc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-1-eve19-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Choir Practice at Our Lady of Visitation
+DTSTART;TZID=America/New_York:20261209T190000
+DTEND;TZID=America/New_York:20261209T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:Our Lady of Visitation\, 3172 South Rd\, Cincinnati\, OH 45248
+DESCRIPTION:High school to adult\; Advent and Christmas season only.\nSou
+ rce: Divine Mercy family bulletin\, Dec 6\, 2026\, page 3. https://bulle
+ tins.discovermass.com/download.php?bulletin=LoQDBsGEQvZqAm%2B8LpRAd8lWi8
+ kYkaunGGyXliG%2FPOaKXwjAWENTb%2Bz0M%2FhzTa67tMQbiSXupSdxXcJMPPrp5z7o466u
+ 832aOx882da5xzc%3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

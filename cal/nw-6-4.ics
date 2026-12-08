@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Transfiguration\, West Milton (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-6-lit6-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Transfiguration
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 6\, 2026\, page 4. https://files.eca
+ tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit11-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Transfiguration
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 6\, 2026\, page 5. https://files.eca
+ tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit12-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Transfiguration
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 6\, 2026\, page 5. https://files.eca
+ tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit24-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Transfiguration
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, page 5. 
+ https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit25-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Mass at Transfiguration
+DTSTART;TZID=America/New_York:20270101T100000
+DTEND;TZID=America/New_York:20270101T110000
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, page 5. 
+ https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-dea46-20261221@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Giving Tree Gifts Due at Transfiguration
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:No time printed.\nSource: Our Lady of Fatima family bulletin\
+ , Dec 6\, 2026\, page 6. https://files.ecatholic.com/2912/bulletins/2026
+ 1206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-dea47-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Flower Tribute Forms Due
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Our Lady of Fatima Family of Parishes
+DESCRIPTION:Forms at church entrances\; checks to your own church.\nNo ti
+ me printed.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\,
+  page 3. https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-con34-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Transfiguration
+DTSTART;TZID=America/New_York:20261210T170000
+DTEND;TZID=America/New_York:20261210T184500
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:Advent 2026 hours.\nSource: Our Lady of Fatima family bulleti
+ n\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/2912/bulletins/20
+ 261206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-ado38-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at Transfiguration
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T190000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:Transfiguration\, 972 S Miami St\, West Milton\, OH 45383
+DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, p
+ age 1. https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

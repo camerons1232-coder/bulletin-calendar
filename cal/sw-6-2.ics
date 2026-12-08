@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Corpus Christi\, New Burlington (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:SW-6-lit6-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-fel11-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Forever Young Seniors Christmas Party at Corpus Christi
+DTSTART;TZID=America/New_York:20261210T113000
+DTEND;TZID=America/New_York:20261210T123000
+LOCATION:Francis Hall\, Corpus Christi\, 2014 Springdale Rd\, Cincinnati\
+ , OH 45231
+DESCRIPTION:Hot lunch\; RSVP required.\nEnd time not printed\, so it is s
+ et to 1 hour.\nSource: Blessed Trinity family bulletin\, Dec 6\, 2026. h
+ ttps://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20C
+ incinnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you
+  go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con16-20261216@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Reconciliation Service at Corpus Christi
+DTSTART;TZID=America/New_York:20261216T190000
+DTEND;TZID=America/New_York:20261216T193000
+LOCATION:Church\, Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 4
+ 5231
+DESCRIPTION:Several priests for individual confessions.\nEnd time not pri
+ nted\, so it is set to 30 minutes.\nSource: Blessed Trinity family bulle
+ tin\, Dec 6\, 2026. https://files.ecatholic.com/34556/documents/2026/12/
+ Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial. Check th
+ e bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit18-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit25-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261225T104500
+DTEND;TZID=America/New_York:20261225T114500
+LOCATION:Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-lit28-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at Corpus Christi
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T173000
+LOCATION:Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 45231
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Bless
+ ed Trinity family bulletin\, Dec 6\, 2026. https://files.ecatholic.com/3
+ 4556/documents/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-ado32-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Adoration at Corpus Christi
+DTSTART;TZID=America/New_York:20261208T170000
+DTEND;TZID=America/New_York:20261208T190000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Church\, Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 4
+ 5231
+DESCRIPTION:Source: Blessed Trinity family bulletin\, Dec 6\, 2026. https
+ ://files.ecatholic.com/34556/documents/2026/12/Blessed%20Trinity%20Cinci
+ nnati%2012-6%20-%20CC.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:SW-6-con34-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Corpus Christi
+DTSTART;TZID=America/New_York:20261208T170000
+DTEND;TZID=America/New_York:20261208T174500
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Church\, Corpus Christi\, 2014 Springdale Rd\, Cincinnati\, OH 4
+ 5231
+DESCRIPTION:None Dec 15-17\, 24\, 26\, 29-31.\nSource: Blessed Trinity fa
+ mily bulletin\, Dec 6\, 2026. https://files.ecatholic.com/34556/document
+ s/2026/12/Blessed%20Trinity%20Cincinnati%2012-6%20-%20CC.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

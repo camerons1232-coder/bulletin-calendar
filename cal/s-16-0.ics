@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sacred Heart\, Cincinnati (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:S-16-lit2-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass (Low Latin) at Sacred Heart
+DTSTART;TZID=America/New_York:20261208T090000
+DTEND;TZID=America/New_York:20261208T100000
+LOCATION:Sacred Heart\, 2733 Massachusetts Ave\, Cincinnati\, OH 45225
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: St. Philip Neri family bulletin\, Dec 6\, 2026\, pag
+ e 2. https://www.oldstmarys.org/wp-content/uploads/OSMSH12062026.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-16-eve8-20261215@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Musical Oratory of Advent
+DTSTART;TZID=America/New_York:20261215T183000
+DTEND;TZID=America/New_York:20261215T193000
+LOCATION:St. Philip Neri Family of Parishes
+DESCRIPTION:Choral reflection on Scripture\, ending with Benediction.\nEn
+ d time not printed\, so it is set to 1 hour.\nSource: St. Philip Neri fa
+ mily bulletin\, Dec 6\, 2026\, page 2. https://www.oldstmarys.org/wp-con
+ tent/uploads/OSMSH12062026.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-16-eve11-20261222@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Decorating at Sacred Heart
+DTSTART;TZID=America/New_York:20261222T173000
+DTEND;TZID=America/New_York:20261222T183000
+LOCATION:Sacred Heart\, 2733 Massachusetts Ave\, Cincinnati\, OH 45225
+DESCRIPTION:Anyone welcome\; contact the office to help.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: St. Philip Neri family bulletin
+ \, Dec 6\, 2026\, page 2. https://www.oldstmarys.org/wp-content/uploads/
+ OSMSH12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-16-dea12-20270106@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Maria for Life Diaper and Wipes Drive
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+LOCATION:St. Philip Neri Family of Parishes
+DESCRIPTION:Bring with your ornament on Epiphany or the Sunday after.\nNo
+  time printed.\nSource: St. Philip Neri family bulletin\, Dec 6\, 2026\,
+  page 2. https://www.oldstmarys.org/wp-content/uploads/OSMSH12062026.pdf
+ \nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:S-16-eve7-20261214@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Catholics United for the Faith at Sacred Heart
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T200000
+RRULE:FREQ=MONTHLY;BYDAY=2MO;UNTIL=20270203T045959Z
+LOCATION:School Building\, First Floor\, Sacred Heart\, 2733 Massachusett
+ s Ave\, Cincinnati\, OH 45225
+DESCRIPTION:Dec 14: Lottie Hilgefort on Advent with the Blessed Mother.\n
+ End time not printed\, so it is set to 1 hour.\nSource: St. Philip Neri 
+ family bulletin\, Dec 6\, 2026\, page 2. https://www.oldstmarys.org/wp-c
+ ontent/uploads/OSMSH12062026.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+END:VCALENDAR

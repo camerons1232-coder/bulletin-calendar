@@ -1,0 +1,660 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Cross (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-1-lit3-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261208T061500
+DTEND;TZID=America/New_York:20261208T071500
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Confession from 6 a.m.\nEnd time not printed\, so it is set t
+ o 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit4-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261208T070000
+DTEND;TZID=America/New_York:20261208T080000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Livestreamed\; confession from 6:30 a.m.\nEnd time not printe
+ d\, so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\
+ , 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b
+ 10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit5-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261208T120000
+DTEND;TZID=America/New_York:20261208T130000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Livestreamed\; confession from 11:30 a.m.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6
+ \, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_6
+ b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit6-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261208T120000
+DTEND;TZID=America/New_York:20261208T130000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Livestreamed\; confession from 11:30 a.m.\nEnd time not print
+ ed\, so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6
+ \, 2026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_6
+ b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit7-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261208T173000
+DTEND;TZID=America/New_York:20261208T183000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Livestreamed\; confession from 5 p.m.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\, 2
+ 026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b107
+ 23959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit8-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261208T193000
+DTEND;TZID=America/New_York:20261208T203000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Livestreamed\; confession from 7 p.m.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\, 2
+ 026\, page 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b107
+ 23959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit9-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit10-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261224T163000
+DTEND;TZID=America/New_York:20261224T173000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit11-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Mary
+DTSTART;TZID=America/New_York:20261224T230000
+DTEND;TZID=America/New_York:20261225T000000
+LOCATION:St. Mary\, 3821 Philothea Rd\, Coldwater\, OH 45828
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit12-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Midnight Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Choir begins 11:30 p.m.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 7. 
+ https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit13-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Midnight Mass at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Choir begins 11:30 p.m.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 7. 
+ https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit14-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit15-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Peter
+DTSTART;TZID=America/New_York:20261225T080000
+DTEND;TZID=America/New_York:20261225T090000
+LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit16-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit17-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Anthony
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit18-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Holy Trinity
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit19-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Joseph
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit20-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Paul
+DTSTART;TZID=America/New_York:20261225T110000
+DTEND;TZID=America/New_York:20261225T120000
+LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con21-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Day of Mercy at Holy Trinity
+DTSTART;TZID=America/New_York:20261210T080000
+DTEND;TZID=America/New_York:20261210T200000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Several priests hearing confessions\; visiting priests 11 a.m
+ . to 2 p.m.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 7.
+  https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\
+ nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado22-20261223@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Candlelit Adoration at Holy Trinity
+DTSTART;TZID=America/New_York:20261223T074500
+DTEND;TZID=America/New_York:20261223T114500
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
+ Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
+ mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado23-20261223@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Candlelit Adoration at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
+ Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
+ mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado24-20261223@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Candlelit Adoration at St. Anthony
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
+ Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
+ mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado25-20261223@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Candlelit Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
+ Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
+ mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado26-20261223@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Candlelit Adoration at St. Mary
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+LOCATION:St. Mary\, 3821 Philothea Rd\, Coldwater\, OH 45828
+DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
+ Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
+ mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado27-20261223@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Candlelit Adoration at St. Paul
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
+ Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
+ mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado28-20261223@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Candlelit Adoration at St. Peter
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
+DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
+ Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
+ mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-fel48-20261211@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Ladies Sodality Advent Party at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T190000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:For MHC ladies\; $10\; RSVP to Megan.\nEnd time not printed\,
+  so it is set to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\, 2
+ 026\, page 9. https://files.cdn-files-a.com/uploads/6703874/normal_6b107
+ 23959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-you49-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Fishers of Fun Rec Night at Holy Trinity
+DTSTART;TZID=America/New_York:20261209T194500
+DTEND;TZID=America/New_York:20261209T203000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Grades 5 to 8.\nSource: Holy Cross family bulletin\, Dec 6\, 
+ 2026\, page 11. https://files.cdn-files-a.com/uploads/6703874/normal_6b1
+ 0723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-you50-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Daughters of the King at St. Joseph
+DTSTART;TZID=America/New_York:20261210T181500
+DTEND;TZID=America/New_York:20261210T194500
+LOCATION:St. Joe's Hall\, St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, O
+ H 45846
+DESCRIPTION:Grades 7 and 8\; RSVP Katie Fortkamp.\nSource: Holy Cross fam
+ ily bulletin\, Dec 6\, 2026\, page 11. https://files.cdn-files-a.com/upl
+ oads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bulletin be
+ fore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-you51-20261217@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Children's Adoration and Storytime at Holy Trinity
+DTSTART;TZID=America/New_York:20261217T151500
+DTEND;TZID=America/New_York:20261217T163000
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Grades K to 5.\nSource: Holy Cross family bulletin\, Dec 6\, 
+ 2026\, page 11. https://files.cdn-files-a.com/uploads/6703874/normal_6b1
+ 0723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-lit52-20270124@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confirmation Mass at Mary Help of Christians
+DTSTART;TZID=America/New_York:20270124T130000
+DTEND;TZID=America/New_York:20270124T140000
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 11. https://files.cdn-files-
+ a.com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-eve53-20270130@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Welcome Men's Retreat at Holy Trinity
+DTSTART;TZID=America/New_York:20270130T083000
+DTEND;TZID=America/New_York:20270130T093000
+LOCATION:Grotto\, Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Men 21 and up\, free\, 25 spots\; ends Sunday about 3 p.m.\nE
+ nd time not printed\, so it is set to 1 hour.\nSource: Holy Cross family
+  bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads
+ /6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con29-20261214@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Peter
+DTSTART;TZID=America/New_York:20261214T174500
+DTEND;TZID=America/New_York:20261214T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270203T045959Z
+LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
+DESCRIPTION:Before the 6:45 p.m. Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
+ ge 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con30-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Joseph
+DTSTART;TZID=America/New_York:20261208T174500
+DTEND;TZID=America/New_York:20261208T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Before the 6:45 p.m. Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
+ ge 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con31-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Holy Trinity
+DTSTART;TZID=America/New_York:20261209T113000
+DTEND;TZID=America/New_York:20261209T120000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Before the noon Mass.\nStart time worked out from the Mass ti
+ me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
+  Holy Cross family bulletin\, Dec 6\, 2026\, page 2. https://files.cdn-f
+ iles-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con32-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Anthony
+DTSTART;TZID=America/New_York:20261210T174500
+DTEND;TZID=America/New_York:20261210T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Before the 6:45 p.m. Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
+ ge 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con33-20261211@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261211T113000
+DTEND;TZID=America/New_York:20261211T120000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270203T045959Z
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Before the noon Mass.\nStart time worked out from the Mass ti
+ me printed.\nEnd time not printed\, so it is set to 30 minutes.\nSource:
+  Holy Cross family bulletin\, Dec 6\, 2026\, page 2. https://files.cdn-f
+ iles-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check t
+ he bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con34-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Holy Trinity
+DTSTART;TZID=America/New_York:20261212T154500
+DTEND;TZID=America/New_York:20261212T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Before the 4:30 p.m. Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
+ ge 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con35-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Anthony
+DTSTART;TZID=America/New_York:20261212T151500
+DTEND;TZID=America/New_York:20261212T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Before the 4 p.m. Mass.\nStart time worked out from the Mass 
+ time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 
+ 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con36-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261212T154500
+DTEND;TZID=America/New_York:20261212T161500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Before the 4:30 p.m. Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
+ ge 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado37-20261214@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Peter
+DTSTART;TZID=America/New_York:20261214T174500
+DTEND;TZID=America/New_York:20261214T183000
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270203T045959Z
+LOCATION:St. Peter\, 1477 Philothea Rd\, St. Peter\, OH
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado38-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Mary
+DTSTART;TZID=America/New_York:20261208T074500
+DTEND;TZID=America/New_York:20261208T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:St. Mary\, 3821 Philothea Rd\, Coldwater\, OH 45828
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado39-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T183000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado40-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at Holy Trinity
+DTSTART;TZID=America/New_York:20261209T080000
+DTEND;TZID=America/New_York:20261209T114500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:Holy Trinity\, 120 E Main St\, Coldwater\, OH 45828
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado41-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Paul
+DTSTART;TZID=America/New_York:20261210T074500
+DTEND;TZID=America/New_York:20261210T170000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:St. Paul\, 517 Meiring Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado42-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Anthony
+DTSTART;TZID=America/New_York:20261210T174500
+DTEND;TZID=America/New_York:20261210T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado43-20261211@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261211T080000
+DTEND;TZID=America/New_York:20261211T114500
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270203T045959Z
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado44-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:First Friday Overnight Adoration at St. Joseph
+DTSTART;TZID=America/New_York:20270101T203000
+DTEND;TZID=America/New_York:20270101T213000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270203T045959Z
+LOCATION:St. Joseph\, 1689 St Joe Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Ends Saturday 8:30 a.m.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. 
+ https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\n
+ Unofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-you54-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Ladies Youth Group at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261209T210000
+DTEND;TZID=America/New_York:20261209T220000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Grades 9 to 12\; no meeting Dec 23 or 30.\nSource: Holy Cross
+  family bulletin\, Dec 6\, 2026\, page 11. https://files.cdn-files-a.com
+ /uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-you55-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Men's Youth Group at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261209T210000
+DTEND;TZID=America/New_York:20261209T220000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Grades 7 to 12\; no meeting Dec 23 or 30.\nSource: Holy Cross
+  family bulletin\, Dec 6\, 2026\, page 11. https://files.cdn-files-a.com
+ /uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bulleti
+ n before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-you56-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:To the Heights at Mary Help of Christians
+DTSTART;TZID=America/New_York:20261208T153000
+DTEND;TZID=America/New_York:20261208T163000
+RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270203T045959Z
+LOCATION:Mary Help of Christians\, 403 Sharpsburg Rd\, Fort Recovery\, OH
+  45846
+DESCRIPTION:Grades 6 to 8\; no meeting Dec 8.\nSource: Holy Cross family 
+ bulletin\, Dec 6\, 2026\, page 11. https://files.cdn-files-a.com/uploads
+ /6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before
+  you go.
+END:VEVENT
+END:VCALENDAR

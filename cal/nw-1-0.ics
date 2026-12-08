@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Anthony\, St. Anthony (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-1-lit17-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Anthony
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Holy 
+ Cross family bulletin\, Dec 6\, 2026\, page 7. https://files.cdn-files-a
+ .com/uploads/6703874/normal_6b10723959d2c.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado24-20261223@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Candlelit Adoration at St. Anthony
+DTSTART;TZID=America/New_York:20261223T183000
+DTEND;TZID=America/New_York:20261223T193000
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:With Christmas lights.\nSource: Holy Cross family bulletin\, 
+ Dec 6\, 2026\, page 7. https://files.cdn-files-a.com/uploads/6703874/nor
+ mal_6b10723959d2c.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con32-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Anthony
+DTSTART;TZID=America/New_York:20261210T174500
+DTEND;TZID=America/New_York:20261210T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Before the 6:45 p.m. Mass.\nStart time worked out from the Ma
+ ss time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, pa
+ ge 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c
+ .pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-con35-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Anthony
+DTSTART;TZID=America/New_York:20261212T151500
+DTEND;TZID=America/New_York:20261212T154500
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Before the 4 p.m. Mass.\nStart time worked out from the Mass 
+ time printed.\nSource: Holy Cross family bulletin\, Dec 6\, 2026\, page 
+ 2. https://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pd
+ f\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-1-ado42-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Anthony
+DTSTART;TZID=America/New_York:20261210T174500
+DTEND;TZID=America/New_York:20261210T183000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270203T045959Z
+LOCATION:St. Anthony\, 471 St Anthony Rd\, Fort Recovery\, OH 45846
+DESCRIPTION:Source: Holy Cross family bulletin\, Dec 6\, 2026\, page 2. h
+ ttps://files.cdn-files-a.com/uploads/6703874/normal_6b10723959d2c.pdf\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

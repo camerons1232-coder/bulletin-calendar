@@ -1,0 +1,231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Patrick\, Troy (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NW-6-lit3-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261208T070000
+DTEND;TZID=America/New_York:20261208T080000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 6\, 2026\, page 4. https://files.eca
+ tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit4-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 6\, 2026\, page 4. https://files.eca
+ tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit5-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T200000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:With incense\; cookies and punch social in the undercroft aft
+ er.\nEnd time not printed\, so it is set to 1 hour.\nSource: Our Lady of
+  Fatima family bulletin\, Dec 6\, 2026\, page 4. https://files.ecatholic
+ .com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit13-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Doors open at 2 p.m.\nEnd time not printed\, so it is set to 
+ 1 hour.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, pag
+ e 5. https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnofficial
+ . Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit14-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T180000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 6\, 2026\, page 5. https://files.eca
+ tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit15-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Midnight Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261225T000000
+DTEND;TZID=America/New_York:20261225T010000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:With incense.\nEnd time not printed\, so it is set to 1 hour.
+ \nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, page 5. ht
+ tps://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check
+  the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit16-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Our L
+ ady of Fatima family bulletin\, Dec 6\, 2026\, page 5. https://files.eca
+ tholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin b
+ efore you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit26-20261231@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Vigil Mass at St. Patrick
+DTSTART;TZID=America/New_York:20261231T170000
+DTEND;TZID=America/New_York:20261231T180000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:New Year's Eve.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, page 5. 
+ https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-lit27-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Mary\, Mother of God Mass at St. Patrick
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T120000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:New Year's Day.\nEnd time not printed\, so it is set to 1 hou
+ r.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, page 5. 
+ https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-you40-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Discipleship: Community Service Project Night at St. Patrick
+DTSTART;TZID=America/New_York:20261213T183000
+DTEND;TZID=America/New_York:20261213T200000
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:For pre-registered teens.\nSource: Our Lady of Fatima family 
+ bulletin\, Dec 6\, 2026\, page 5. https://files.ecatholic.com/2912/bulle
+ tins/20261206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-you41-20261217@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:PHILIA Young Adult Volleyball at St. Patrick
+DTSTART;TZID=America/New_York:20261217T190000
+DTEND;TZID=America/New_York:20261217T210000
+LOCATION:Parish Center\, St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Young adults\; see the GroupMe or email Fr. Schmiesing.\nSour
+ ce: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, page 5. https://
+ files.ecatholic.com/2912/bulletins/20261206.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-dea44-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Giving Tree Gifts Due at St. Patrick
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:No time printed.\nSource: Our Lady of Fatima family bulletin\
+ , Dec 6\, 2026\, page 6. https://files.ecatholic.com/2912/bulletins/2026
+ 1206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-dea47-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Flower Tribute Forms Due
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Our Lady of Fatima Family of Parishes
+DESCRIPTION:Forms at church entrances\; checks to your own church.\nNo ti
+ me printed.\nSource: Our Lady of Fatima family bulletin\, Dec 6\, 2026\,
+  page 3. https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnoffi
+ cial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-con33-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Patrick
+DTSTART;TZID=America/New_York:20261209T170000
+DTEND;TZID=America/New_York:20261209T184500
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Advent 2026 hours.\nSource: Our Lady of Fatima family bulleti
+ n\, Dec 6\, 2026\, page 1. https://files.ecatholic.com/2912/bulletins/20
+ 261206.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-con36-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Patrick
+DTSTART;TZID=America/New_York:20261212T160000
+DTEND;TZID=America/New_York:20261212T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, p
+ age 1. https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-ado37-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Eucharistic Adoration at St. Patrick
+DTSTART;TZID=America/New_York:20261209T083000
+DTEND;TZID=America/New_York:20261209T190000
+RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270203T045959Z
+LOCATION:St. Patrick\, 409 E Main St\, Troy\, OH 45373
+DESCRIPTION:Source: Our Lady of Fatima family bulletin\, Dec 6\, 2026\, p
+ age 1. https://files.ecatholic.com/2912/bulletins/20261206.pdf\nUnoffici
+ al. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NW-6-fel50-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Knights of Columbus Council 3873 at St. Patrick
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+RRULE:FREQ=MONTHLY;BYDAY=2TH;UNTIL=20270202
+LOCATION:Parish Center\, Room 6\, St. Patrick\, 409 E Main St\, Troy\, OH
+  45373
+DESCRIPTION:Time not printed.\nNo time printed.\nSource: Our Lady of Fati
+ ma family bulletin\, Dec 6\, 2026\, page 8. https://files.ecatholic.com/
+ 2912/bulletins/20261206.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+END:VCALENDAR

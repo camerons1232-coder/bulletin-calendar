@@ -1,0 +1,510 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mother of God (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-5-lit2-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261208T083000
+DTEND;TZID=America/New_York:20261208T093000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 
+ 5. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit3-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Ascension
+DTSTART;TZID=America/New_York:20261208T090000
+DTEND;TZID=America/New_York:20261208T100000
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 
+ 5. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit4-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Albert the Great
+DTSTART;TZID=America/New_York:20261208T120000
+DTEND;TZID=America/New_York:20261208T130000
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 
+ 5. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit5-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261208T180000
+DTEND;TZID=America/New_York:20261208T190000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 
+ 5. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit6-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Immaculate Conception Mass at Ascension
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T200000
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:Holy day of obligation.\nEnd time not printed\, so it is set 
+ to 1 hour.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 
+ 5. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the b
+ ulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit7-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Ascension
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit8-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Ascension
+DTSTART;TZID=America/New_York:20261224T173000
+DTEND;TZID=America/New_York:20261224T183000
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit9-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at Ascension
+DTSTART;TZID=America/New_York:20261224T220000
+DTEND;TZID=America/New_York:20261224T230000
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:Lessons and Carols at 9:30 p.m. before Mass.\nEnd time not pr
+ inted\, so it is set to 1 hour.\nSource: Mother of God family bulletin\,
+  Dec 6\, 2026\, page 7. https://www.mgparish.org/s/MGFP_12062026.pdf\nUn
+ official. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit10-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Albert the Great
+DTSTART;TZID=America/New_York:20261224T150000
+DTEND;TZID=America/New_York:20261224T160000
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit11-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Albert the Great
+DTSTART;TZID=America/New_York:20261224T180000
+DTEND;TZID=America/New_York:20261224T190000
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit12-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261224T153000
+DTEND;TZID=America/New_York:20261224T163000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit13-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Eve Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T200000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit14-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at Ascension
+DTSTART;TZID=America/New_York:20261225T093000
+DTEND;TZID=America/New_York:20261225T103000
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit15-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Albert the Great
+DTSTART;TZID=America/New_York:20261225T100000
+DTEND;TZID=America/New_York:20261225T110000
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit16-20261225@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Day Mass at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit17-20261224@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Lessons and Carols at Ascension
+DTSTART;TZID=America/New_York:20261224T213000
+DTEND;TZID=America/New_York:20261224T223000
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:Before the 10 p.m. Mass.\nStart time worked out from the Mass
+  time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ Mother of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgpar
+ ish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-con18-20261214@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Penance Service at Ascension
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T193000
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:Family of parishes Advent reconciliation service.\nEnd time n
+ ot printed\, so it is set to 30 minutes.\nSource: Mother of God family b
+ ulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.org/s/MGFP_1206202
+ 6.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-ado27-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Adoration at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261213T140000
+DTEND;TZID=America/New_York:20261213T160000
+LOCATION:Day Chapel\, St. Charles Borromeo\, 4500 Ackerman Blvd\, Ketteri
+ ng\, OH 45429
+DESCRIPTION:Hosted by Knights of Columbus Council 14995.\nSource: Mother 
+ of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.org
+ /s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-ado28-20261220@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Adoration at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261220T140000
+DTEND;TZID=America/New_York:20261220T160000
+LOCATION:Day Chapel\, St. Charles Borromeo\, 4500 Ackerman Blvd\, Ketteri
+ ng\, OH 45429
+DESCRIPTION:Hosted by Knights of Columbus Council 14995.\nSource: Mother 
+ of God family bulletin\, Dec 6\, 2026\, page 7. https://www.mgparish.org
+ /s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-dea31-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Giving Tree Gifts Due at St. Charles Borromeo
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Up to $50 per tag unless noted.\nNo time printed.\nSource: Mo
+ ther of God family bulletin\, Dec 6\, 2026\, page 9. https://www.mgparis
+ h.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve33-20270118@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:OCIA Grad School: Theology of the Body at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270118T183000
+DTEND;TZID=America/New_York:20270118T200000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Sexual ethics and Theology of the Body with Norm Rich.\nSourc
+ e: Mother of God family bulletin\, Dec 6\, 2026\, page 8. https://www.mg
+ parish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before yo
+ u go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve34-20261208@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Study: Behold at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261208T190000
+DTEND;TZID=America/New_York:20261208T203000
+LOCATION:Day Chapel\, St. Charles Borromeo\, 4500 Ackerman Blvd\, Ketteri
+ ng\, OH 45429
+DESCRIPTION:Bring your own Behold journal\; register with Deacon Jesse Fa
+ nning.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 8. h
+ ttps://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve35-20261215@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Study: Behold at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261215T190000
+DTEND;TZID=America/New_York:20261215T203000
+LOCATION:Day Chapel\, St. Charles Borromeo\, 4500 Ackerman Blvd\, Ketteri
+ ng\, OH 45429
+DESCRIPTION:Bring your own Behold journal\; register with Deacon Jesse Fa
+ nning.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 8. h
+ ttps://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve36-20261222@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Advent Study: Behold at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T203000
+LOCATION:Day Chapel\, St. Charles Borromeo\, 4500 Ackerman Blvd\, Ketteri
+ ng\, OH 45429
+DESCRIPTION:Bring your own Behold journal\; register with Deacon Jesse Fa
+ nning.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 8. h
+ ttps://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve37-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Infant Baptism Preparation Class at St. Albert the Great
+DTSTART;TZID=America/New_York:20261209T183000
+DTEND;TZID=America/New_York:20261209T193000
+LOCATION:Spirit Center\, St. Albert the Great\, 3033 Far Hills Ave\, Dayt
+ on\, OH 45429
+DESCRIPTION:RSVP required to Kristi Gaston.\nEnd time not printed\, so it
+  is set to 1 hour.\nSource: Mother of God family bulletin\, Dec 6\, 2026
+ \, page 2. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve38-20270111@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Infant Baptism Preparation Class at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T200000
+LOCATION:Borromeo Room\, St. Charles Borromeo\, 4500 Ackerman Blvd\, Kett
+ ering\, OH 45429
+DESCRIPTION:RSVP required to Joe Ollier.\nEnd time not printed\, so it is
+  set to 1 hour.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, 
+ page 2. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check 
+ the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve39-20261210@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Women's Advent Evening of Reflection at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261210T190000
+DTEND;TZID=America/New_York:20261210T203000
+LOCATION:Charles Room\, St. Charles Borromeo\, 4500 Ackerman Blvd\, Kette
+ ring\, OH 45429
+DESCRIPTION:Living Heaven Now\; light refreshments\; sponsored by Regnum 
+ Christi.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 8.
+  https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bul
+ letin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-lit40-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Our Lady of Guadalupe Celebration at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261212T083000
+DTEND;TZID=America/New_York:20261212T093000
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Mass\, dances\, reconciliation\, food and fellowship\; RSVP b
+ y QR code.\nEnd time not printed\, so it is set to 1 hour.\nSource: Moth
+ er of God family bulletin\, Dec 6\, 2026\, page 6. https://www.mgparish.
+ org/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve41-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Food Pantry Collection at Ascension
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:Weekend of Dec 12-13\; nonperishable food and hygiene items.\
+ nNo time printed.\nSource: Mother of God family bulletin\, Dec 6\, 2026\
+ , page 10. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve42-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Food Pantry Collection at St. Albert the Great
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:Weekend of Dec 12-13\; nonperishable food and hygiene items.\
+ nNo time printed.\nSource: Mother of God family bulletin\, Dec 6\, 2026\
+ , page 10. https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Che
+ ck the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-fel43-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Coffee and Donuts at Ascension
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+LOCATION:Witzman Center\, Ascension\, 2025 Woodman Dr\, Kettering\, OH 45
+ 420
+DESCRIPTION:After the morning Masses\; supports two seminarians.\nNo time
+  printed.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 8
+ . https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-fel44-20261214@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Prayer Shawl Ministry at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261214T093000
+DTEND;TZID=America/New_York:20261214T103000
+LOCATION:Borromeo Room\, St. Charles Borromeo\, 4500 Ackerman Blvd\, Kett
+ ering\, OH 45429
+DESCRIPTION:Wrapping shawls for the Kettering Hospital Christmas Project.
+ \nEnd time not printed\, so it is set to 1 hour.\nSource: Mother of God 
+ family bulletin\, Dec 6\, 2026\, page 8. https://www.mgparish.org/s/MGFP
+ _12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-eve45-20261219@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Christmas Food Baskets Assembly at St. Charles Borromeo
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+LOCATION:School Parking Lot\, St. Charles Borromeo\, 4500 Ackerman Blvd\,
+  Kettering\, OH 45429
+DESCRIPTION:Filling bags with holiday meals for 50 families.\nNo time pri
+ nted.\nSource: Mother of God family bulletin\, Dec 6\, 2026\, page 10. h
+ ttps://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulle
+ tin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-con19-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Ascension
+DTSTART;TZID=America/New_York:20261212T154500
+DTEND;TZID=America/New_York:20261212T163000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:Source: Mother of God family bulletin\, Dec 6\, 2026\, page 2
+ . https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-con20-20261213@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at Ascension
+DTSTART;TZID=America/New_York:20261213T160000
+DTEND;TZID=America/New_York:20261213T163000
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270203T045959Z
+LOCATION:Ascension\, 2025 Woodman Dr\, Kettering\, OH 45420
+DESCRIPTION:Source: Mother of God family bulletin\, Dec 6\, 2026\, page 2
+ . https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-con21-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Albert the Great
+DTSTART;TZID=America/New_York:20261212T150000
+DTEND;TZID=America/New_York:20261212T160000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:Source: Mother of God family bulletin\, Dec 6\, 2026\, page 2
+ . https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-con22-20261212@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Confession at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T103000
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270203T045959Z
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Source: Mother of God family bulletin\, Dec 6\, 2026\, page 2
+ . https://www.mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bu
+ lletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-ado23-20261211@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Exposition and Confessions at St. Albert the Great
+DTSTART;TZID=America/New_York:20261211T123000
+DTEND;TZID=America/New_York:20261211T133000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270203T045959Z
+LOCATION:St. Albert the Great\, 3033 Far Hills Ave\, Dayton\, OH 45429
+DESCRIPTION:Following the noon Mass.\nStart time worked out from the Mass
+  time printed.\nEnd time not printed\, so it is set to 1 hour.\nSource: 
+ Mother of God family bulletin\, Dec 6\, 2026\, page 2. https://www.mgpar
+ ish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-ado24-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Adoration with Exposition at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270203T045959Z
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:Following the 8:30 a.m. Mass.\nStart time worked out from the
+  Mass time printed.\nEnd time not printed\, so it is set to 1 hour.\nSou
+ rce: Mother of God family bulletin\, Dec 6\, 2026\, page 2. https://www.
+ mgparish.org/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before 
+ you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-5-ado25-20270101@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Holy Hour for Vocations at St. Charles Borromeo
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T200000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;UNTIL=20270203T045959Z
+LOCATION:St. Charles Borromeo\, 4500 Ackerman Blvd\, Kettering\, OH 45429
+DESCRIPTION:End time not printed\, so it is set to 1 hour.\nSource: Mothe
+ r of God family bulletin\, Dec 6\, 2026\, page 2. https://www.mgparish.o
+ rg/s/MGFP_12062026.pdf\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR

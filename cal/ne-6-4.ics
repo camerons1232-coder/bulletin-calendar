@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bulletin to Calendar//Prototype//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Trinity\, Dayton (Bulletin to Calendar)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:NE-6-fel10-20261209@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Program and Lunch
+DTSTART;TZID=America/New_York:20261209T120000
+DTEND;TZID=America/New_York:20261209T140000
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:Englewood Civic Band\; reserve by noon Dec 7.\nSource: St. Ga
+ spar family bulletin\, Dec 6\, 2026\, page 5. https://bulletins.discover
+ mass.com/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw9r%2Fpo4V3CoE3Dl
+ tnMIv46sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepBckQTTzlTJaRdWHrQ
+ %3D\nUnofficial. Check the bulletin before you go.
+END:VEVENT
+BEGIN:VEVENT
+UID:NE-6-eve27-20270107@bulletin-to-calendar
+DTSTAMP:20261208T235239Z
+SUMMARY:Bible Study of St. Paul: Philippians
+DTSTART;TZID=America/New_York:20270107T183000
+DTEND;TZID=America/New_York:20270107T193000
+LOCATION:St. Gaspar Family of Parishes
+DESCRIPTION:First class\; free\; register via Flocknote or St. Paul offic
+ e.\nEnd time not printed\, so it is set to 1 hour.\nSource: St. Gaspar f
+ amily bulletin\, Dec 6\, 2026\, page 8. https://bulletins.discovermass.c
+ om/download.php?bulletin=Btcx%2F5Ldp10avZmX576%2Bw9r%2Fpo4V3CoE3DltnMIv4
+ 6sxinkqscNjYHEHoCqhrEcGWqOW6vN53nwfiewnyZhyPwYUepBckQTTzlTJaRdWHrQ%3D\nU
+ nofficial. Check the bulletin before you go.
+END:VEVENT
+END:VCALENDAR
